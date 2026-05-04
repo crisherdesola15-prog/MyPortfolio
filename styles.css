@@ -7,7 +7,7 @@
 
 body {
     color: white;
-    background: linear-gradient(270deg, #000000, #8b0000, #ff0000, #000000);
+    background: linear-gradient(270deg, #363434, #8b0000, #ff0000, #363434);
     background-size: 800% 800%;
     animation: gradientMove 10s ease infinite;
 }
